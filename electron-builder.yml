@@ -1,0 +1,38 @@
+appId: com.devos.environment
+productName: DevOS
+copyright: Copyright © 2026 DevOS Team
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - node_modules/sql.js/dist/sql-wasm.wasm
+  - node_modules/sql.js/dist/sql-wasm.js
+asar: true
+asarUnpack:
+  - node_modules/sql.js/dist/sql-wasm.wasm
+win:
+  icon: build/icon.ico
+  publisherName: DevOS Team
+  artifactName: DevOS-${version}-${arch}.${ext}
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: DevOS
+  uninstallDisplayName: DevOS — Unified Developer Environment
+  deleteAppDataOnUninstall: false
+  artifactName: DevOS-Setup.exe
+portable:
+  artifactName: DevOS-Portable.exe
