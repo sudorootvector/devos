@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="420">
+  <defs>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14" />
+      <stop offset="100%" stop-color="#111621" />
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <filter id="pulseGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="1184" height="404" rx="16" fill="url(#winBg)" stroke="#232C3D" stroke-width="1.5" />
+
+  <!-- Top Window Bar -->
+  <rect x="8" y="8" width="1184" height="40" rx="16" fill="#141A26" />
+  <rect x="8" y="34" width="1184" height="14" fill="#141A26" />
+  <line x1="8" y1="48" x2="1192" y2="48" stroke="#232C3D" stroke-width="1" />
+  <circle cx="34" cy="28" r="5.5" fill="#EF4444" opacity="0.85" />
+  <circle cx="54" cy="28" r="5.5" fill="#F59E0B" opacity="0.85" />
+  <circle cx="74" cy="28" r="5.5" fill="#22C55E" opacity="0.85" />
+  <text x="600" y="32" text-anchor="middle" fill="#9AA7BD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600">
+    DevOS — Live 5-Minute Developer Workflow
+  </text>
+
+  <!-- Left Sidebar Mockup -->
+  <rect x="8" y="48" width="210" height="364" fill="#111621" />
+  <line x1="218" y1="48" x2="218" y2="412" stroke="#232C3D" stroke-width="1" />
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="500">
+    <rect x="20" y="66" width="186" height="30" rx="7" fill="#3B82F6" opacity="0.16" />
+    <text x="36" y="85" fill="#60A5FA" font-weight="700">● Home</text>
+    <text x="36" y="116" fill="#9AA7BD">○ Projects</text>
+    <text x="36" y="144" fill="#9AA7BD">○ Code Studio</text>
+    <text x="36" y="172" fill="#9AA7BD">○ AI Sessions</text>
+    <text x="36" y="200" fill="#9AA7BD">○ Integrations</text>
+    <text x="36" y="228" fill="#9AA7BD">○ API Universe</text>
+    <text x="36" y="256" fill="#9AA7BD">○ Database Studio</text>
+    <text x="36" y="284" fill="#9AA7BD">○ Testing Lab</text>
+    <text x="36" y="312" fill="#9AA7BD">○ Automations</text>
+
+    <!-- Mode Pill -->
+    <rect x="20" y="356" width="186" height="34" rx="8" fill="#0B0E14" stroke="#232C3D" />
+    <rect x="24" y="360" width="88" height="26" rx="6" fill="#1B2232" />
+    <text x="68" y="377" text-anchor="middle" fill="#E6EDF6" font-size="11.5" font-weight="600">Beginner</text>
+    <text x="158" y="377" text-anchor="middle" fill="#6C7A93" font-size="11.5">Advanced</text>
+  </g>
+
+  <!-- 5-Step Animated Pipeline -->
+  <text x="252" y="84" fill="#E6EDF6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">
+    From Zero to Running App in 5 Minutes
+  </text>
+
+  <!-- Pipeline Track -->
+  <line x1="310" y1="145" x2="1090" y2="145" stroke="#232C3D" stroke-width="4" stroke-linecap="round" />
+  <line x1="310" y1="145" x2="1090" y2="145" stroke="url(#pipeGrad)" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 10">
+    <animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.8s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Traveling Glowing Pulse -->
+  <circle cx="310" cy="145" r="7" fill="#22D3EE" filter="url(#pulseGlow)">
+    <animate attributeName="cx" values="310;1090" dur="4.5s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- 5 Step Nodes -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" text-anchor="middle">
+    <!-- Step 1 -->
+    <g transform="translate(310, 145)">
+      <circle r="22" fill="#141A26" stroke="#3B82F6" stroke-width="2.5" />
+      <text y="5" fill="#60A5FA" font-size="14" font-weight="700">1</text>
+      <text y="44" fill="#E6EDF6" font-size="12.5" font-weight="600">Open DevOS</text>
+      <text y="60" fill="#6C7A93" font-size="11">5-Min Onboarding</text>
+    </g>
+    <!-- Step 2 -->
+    <g transform="translate(505, 145)">
+      <circle r="22" fill="#141A26" stroke="#6366F1" stroke-width="2.5" />
+      <text y="5" fill="#818CF8" font-size="14" font-weight="700">2</text>
+      <text y="44" fill="#E6EDF6" font-size="12.5" font-weight="600">Create Project</text>
+      <text y="60" fill="#6C7A93" font-size="11">Templates &amp; Git</text>
+    </g>
+    <!-- Step 3 -->
+    <g transform="translate(700, 145)">
+      <circle r="22" fill="#141A26" stroke="#06B6D4" stroke-width="2.5" />
+      <text y="5" fill="#22D3EE" font-size="14" font-weight="700">3</text>
+      <text y="44" fill="#E6EDF6" font-size="12.5" font-weight="600">Code Studio</text>
+      <text y="60" fill="#6C7A93" font-size="11">VS Code + Files</text>
+    </g>
+    <!-- Step 4 -->
+    <g transform="translate(895, 145)">
+      <circle r="22" fill="#141A26" stroke="#A855F7" stroke-width="2.5" />
+      <text y="5" fill="#C084FC" font-size="14" font-weight="700">4</text>
+      <text y="44" fill="#E6EDF6" font-size="12.5" font-weight="600">Ask OpenCode</text>
+      <text y="60" fill="#6C7A93" font-size="11">AI Diffs &amp; Help</text>
+    </g>
+    <!-- Step 5 -->
+    <g transform="translate(1090, 145)">
+      <circle r="22" fill="#141A26" stroke="#22C55E" stroke-width="2.5" />
+      <text y="5" fill="#4ADE80" font-size="14" font-weight="700">5</text>
+      <text y="44" fill="#E6EDF6" font-size="12.5" font-weight="600">Run &amp; Test</text>
+      <text y="60" fill="#6C7A93" font-size="11">Live Output</text>
+    </g>
+  </g>
+
+  <!-- Live Terminal Output Card -->
+  <rect x="252" y="232" width="904" height="156" rx="10" fill="#0E131D" stroke="#232C3D" />
+  <text x="272" y="256" fill="#9AA7BD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">
+    LIVE RUNNER OUTPUT — Welcome Sample App
+  </text>
+  <rect x="1050" y="241" width="88" height="22" rx="11" fill="#22C55E" opacity="0.16" />
+  <circle cx="1065" cy="252" r="4" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="1076" y="256" fill="#4ADE80" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700">RUNNING</text>
+
+  <g font-family="Consolas, Cascadia Code, monospace" font-size="12.5">
+    <text x="272" y="286" fill="#60A5FA">&gt; node server.js</text>
+    <text x="272" y="310" fill="#E2E8F0" opacity="0">
+      DevOS sample server running at http://localhost:3456
+      <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.15;1" dur="5s" repeatCount="indefinite" />
+    </text>
+    <text x="272" y="334" fill="#4ADE80" opacity="0">
+      ✓ Tests passed: 6/6 (SQLite, SSRF Guard, Path Safety, CSV Export)
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.35;0.5;1" dur="5s" repeatCount="indefinite" />
+    </text>
+    <text x="272" y="358" fill="#A5B4FC" opacity="0">
+      ✓ Ready: Ctrl+Shift+P (Command Palette) • Ctrl+K (Global Search)
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6;0.75;1" dur="5s" repeatCount="indefinite" />
+    </text>
+  </g>
+</svg>

@@ -1,21 +1,22 @@
 <div align="center">
 
-<img src="build/icon.png" alt="DevOS Logo" width="96" height="96" />
+<img src="assets/hero-banner.svg" alt="DevOS Animated Hero Banner" width="100%" />
 
-# DevOS — The Unified Developer Environment
+<br />
 
-**Maximum capability. Minimum complexity. One unified experience.**
-
-[![Platform](https://img.shields.io/badge/Platform-Windows%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#installation)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#build--installation)
 [![Electron](https://img.shields.io/badge/Electron-33-47848F?style=for-the-badge&logo=electron&logoColor=white)](#tech-stack)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#tech-stack)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](#tech-stack)
 [![SQLite](https://img.shields.io/badge/SQLite-sql.js-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](#tech-stack)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](#license)
+[![Tests](https://img.shields.io/badge/Tests-6%2F6%20Passing-22C55E?style=for-the-badge)](#automated-testing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=for-the-badge)](#license)
+
+<br />
 
 *An all-in-one desktop developer workspace for Windows — powerful enough for experienced engineers, yet intuitive enough for a complete beginner to master in **5 minutes**.*
 
-[Overview](#-why-devos) • [5-Minute Workflow](#-the-5-minute-beginner-experience) • [Modules](#-core-modules) • [Integrations](#-supported-integrations) • [Security](#-security--architecture) • [Build & Install](#-build--installation)
+[✨ Why DevOS](#-why-devos) • [🚀 5-Minute Workflow](#-the-5-minute-beginner-experience) • [🧩 Core Modules](#-core-modules) • [🔌 Integrations](#-supported-integrations) • [🛡️ Security](#️-security--architecture) • [📦 Build & Install](#-build--installation)
 
 </div>
 
@@ -27,13 +28,22 @@ Modern software development often forces beginners and professionals alike to ju
 
 **DevOS** unifies the entire lifecycle into one calm, fast, keyboard-accessible Windows desktop application—without replacing the tools you already love (like **Visual Studio Code** and **OpenCode**).
 
-- **Progressive Complexity:** Switch seamlessly between **Beginner Mode** (essential controls, plain-English explanations, guided onboarding) and **Advanced Mode** (full dependency trees, custom commands, granular controls) without ever breaking your project.
-- **Real Functionality, Zero Mockups:** Every module executes real system checks, real SQL queries, real HTTP requests, real test suites, and real process management.
-- **Dark & Light Themes:** Minimalist, high-contrast UI designed for everyday focus.
+| Experience | What You Get |
+| :--- | :--- |
+| **🟢 Beginner Mode** | Essential controls, plain-English explanations, guided 5-minute onboarding, and a safe ready-made **Welcome Sample App**. |
+| **🔵 Advanced Mode** | Full dependency trees, custom commands, granular security toggles, and multi-environment workflows without changing your project. |
+| **⚡ Real Functionality** | Every module executes real system checks, real SQL queries, real HTTP requests, real test suites, and real process management. |
+| **🎨 Dark & Light Themes** | Minimalist, high-contrast UI designed for everyday focus. |
 
 ---
 
 ## 🚀 The 5-Minute Beginner Experience
+
+<div align="center">
+  <img src="assets/workflow-preview.svg" alt="DevOS Live 5-Minute Workflow" width="100%" />
+</div>
+
+<br />
 
 Anyone new to coding can go from zero to a running application in five steps:
 
@@ -43,7 +53,7 @@ Anyone new to coding can go from zero to a running application in five steps:
 4. **Ask OpenCode for Help** — Start a project-aware AI session to summarize your code, debug errors, or suggest tests.
 5. **Run & View Output** — Start your local dev server, view live logs, and preview the running app directly inside DevOS.
 
-> **Keyboard Shortcuts:**
+> **Keyboard Shortcuts**
 > - `Ctrl + Shift + P` — Open the global **Command Palette**
 > - `Ctrl + K` — Open **Global Search** across projects, sessions, APIs, databases, snippets, and docs
 
@@ -56,7 +66,7 @@ Anyone new to coding can go from zero to a running application in five steps:
 | **🏠 Home (Command Centre)** | Customizable, reorderable, and hideable widgets for quick actions, recent projects, running dev servers, AI sessions, project health, integration status, activity, and learning progress. |
 | **📁 Projects** | Create, import, duplicate, rename, and archive projects. Auto-detects language, framework, package manager, dependencies, and Git status. Includes `.env` editor, notes, full-text file search, and one-click backups/restore points. |
 | **💻 Code Studio** | Integrated VS Code launcher, terminal launcher (`PowerShell`, `CMD`, `Git Bash`, `WSL`), project file tree & quick editor, dev server process runner, live log viewer, and sandboxed browser preview. |
-| **✨ AI Sessions (OpenCode)** | Project-aware AI chat integrated with the OpenCode CLI. Supports session organization by project, permission-gated file change diffs (Accept/Reject), and honest local project summaries when OpenCode is not yet installed. |
+| **✨ AI Sessions (OpenCode)** | Project-aware AI chat integrated with the OpenCode CLI. Supports session organization by project, permission-gated file change diffs (`Accept` / `Reject`), and honest local project summaries when OpenCode is not yet installed. |
 | **🔌 Integrations Hub** | Automatic local detection (`installed`, `connected`, `disconnected`, `unavailable`) with health checks, version reporting, and setup guides. |
 | **🌐 API Universe** | Curated + live **APIs.guru** OpenAPI 2 & 3 discovery, endpoint explorer, code generation, saved collections, DPAPI credential storage, and an **SSRF-protected** HTTP playground. |
 | **🗄️ Database Studio** | Connect to **SQLite** (built-in `sql.js`), **PostgreSQL** (`pg`), and **MySQL** (`mysql2`). Browse tables, run SQL with plain-English explanations, save queries, export CSV, and confirm destructive SQL. |
@@ -75,12 +85,16 @@ Anyone new to coding can go from zero to a running application in five steps:
 <details>
 <summary><strong>View all 23 supported tools, runtimes, terminals, and databases</strong></summary>
 
-- **Development Tools:** Visual Studio Code, OpenCode, Git, GitHub CLI (`gh`), Docker, WSL
-- **Terminal Ecosystem:** PowerShell, Command Prompt (`cmd`), Git Bash, WSL Terminals
-- **JavaScript Ecosystem:** Node.js, npm, pnpm, Yarn
-- **Python Ecosystem:** Python, pip, uv
-- **Database Engines:** SQLite (built-in `sql.js`), PostgreSQL (`pg`), MySQL (`mysql2`)
-- **Other Tools:** Bruno, Postman, Figma Desktop, OpenSSH Client
+<br />
+
+| Category | Supported Integrations |
+| :--- | :--- |
+| **Development Tools** | Visual Studio Code, OpenCode, Git, GitHub CLI (`gh`), Docker, WSL |
+| **Terminal Ecosystem** | PowerShell, Command Prompt (`cmd`), Git Bash, WSL Terminals |
+| **JavaScript Ecosystem** | Node.js, npm, pnpm, Yarn |
+| **Python Ecosystem** | Python, pip, uv |
+| **Database Engines** | SQLite (built-in `sql.js`), PostgreSQL (`pg`), MySQL (`mysql2`) |
+| **Other Tools** | Bruno, Postman, Figma Desktop, OpenSSH Client |
 
 </details>
 
@@ -111,8 +125,8 @@ DevOS is engineered with defense-in-depth from the ground up:
 ## 📦 Build & Installation
 
 ### Option 1: Windows Installer / Portable
-1. Download **`DevOS-Setup.exe`** (NSIS installer with Start Menu & Desktop shortcuts, custom install path, and clean uninstaller) or **`DevOS-Portable.exe`**.
-2. Run the executable. User data is stored safely in `%APPDATA%\DevOS\devos.sqlite` and preserved across updates.
+1. Run **`DevOS-Setup.exe`** (NSIS installer with Start Menu & Desktop shortcuts, custom install path, and clean uninstaller) or **`DevOS-Portable.exe`**.
+2. User data is stored safely in `%APPDATA%\DevOS\devos.sqlite` and preserved across updates.
 
 ### Option 2: Build from Source (Windows)
 
@@ -164,3 +178,7 @@ Run `npm test` to execute the built-in test suite (`tests/devos.test.mjs`):
 ## 📄 License
 
 Distributed under the **MIT License**. See [package.json](package.json) for details.
+
+<div align="center">
+  <img src="assets/footer-wave.svg" alt="DevOS Animated Footer" width="100%" />
+</div>
